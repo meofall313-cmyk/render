@@ -1,0 +1,12 @@
+{
+  "name": "bsgold-proxy",
+  "version": "1.0.0",
+  "description": "BSGold URL Proxy for Render.com",
+  "main": "render_proxy_server.js",
+  "scripts": {
+    "start": "node render_proxy_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
